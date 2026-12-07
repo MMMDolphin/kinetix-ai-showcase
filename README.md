@@ -60,10 +60,12 @@ Only points on the body cross from the camera to the rules; no frame leaves the 
 
 ## Screenshots
 
-![AI cue during a lunge](screenshots/ai-cue-lunge.webp)
+<img src="screenshots/ai-cue-lunge.webp" alt="AI cue during a lunge" width="300">
+
 AI mode outdoors: the coach says "Straighten your torso" during a lunge, with the clean-rep counter.
 
-![Clean rep during a squat](screenshots/ai-clean-rep-squat.webp)
+<img src="screenshots/ai-clean-rep-squat.webp" alt="Clean rep during a squat" width="300">
+
 A clean squat rep: the skeleton stays green and the counter goes up.
 
 ![Website AI correction section](screenshots/website-ai-correction.webp)
